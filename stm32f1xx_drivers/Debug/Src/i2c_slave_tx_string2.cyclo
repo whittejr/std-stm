@@ -1,0 +1,7 @@
+../Src/i2c_slave_tx_string2.c:16:6:delay	2
+../Src/i2c_slave_tx_string2.c:37:6:I2C1_GPIOInits	1
+../Src/i2c_slave_tx_string2.c:53:6:I2C1_Inits	1
+../Src/i2c_slave_tx_string2.c:63:5:main	1
+../Src/i2c_slave_tx_string2.c:82:7:I2C1_EV_IRQHandler	1
+../Src/i2c_slave_tx_string2.c:88:7:I2C1_ER_IRQHandler	1
+../Src/i2c_slave_tx_string2.c:95:7:I2C_ApplicationEventCallback	9

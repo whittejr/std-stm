@@ -1,0 +1,6 @@
+"./Src/001led_toggle.o"
+"./Src/002led_button2.o"
+"./Src/003button_interrupt.o"
+"./Src/syscalls.o"
+"./Src/sysmem.o"
+"./Startup/startup_stm32f103c8tx.o"

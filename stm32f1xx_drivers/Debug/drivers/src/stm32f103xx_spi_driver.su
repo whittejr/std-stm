@@ -1,0 +1,9 @@
+../drivers/src/stm32f103xx_spi_driver.c:26:6:SPI_PCLKControl	16	static
+../drivers/src/stm32f103xx_spi_driver.c:50:6:SPI_Init	24	static
+../drivers/src/stm32f103xx_spi_driver.c:112:6:SPI_DeInit	16	static
+../drivers/src/stm32f103xx_spi_driver.c:116:9:SPI_GetFlagStatus	16	static
+../drivers/src/stm32f103xx_spi_driver.c:135:6:SPI_SendData	24	static
+../drivers/src/stm32f103xx_spi_driver.c:173:6:SPI_PeripheralControl	16	static
+../drivers/src/stm32f103xx_spi_driver.c:193:6:SPI_SSIConfig	16	static
+../drivers/src/stm32f103xx_spi_driver.c:213:6:SPI_ReceiveData	24	static
+../drivers/src/stm32f103xx_spi_driver.c:250:6:SPI_SSOEConfig	16	static

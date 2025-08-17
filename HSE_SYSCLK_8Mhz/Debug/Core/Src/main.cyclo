@@ -1,0 +1,5 @@
+../Drivers/STM32WBxx_HAL_Driver/Inc/stm32wbxx_ll_rcc.h:1490:22:LL_RCC_HSI_Disable	1
+../Core/Src/main.c:26:5:main	1
+../Core/Src/main.c:65:6:UART1_Init	2
+../Core/Src/main.c:79:6:Error_handler	1
+../Core/Src/main.c:84:6:SystemClockConfig	3

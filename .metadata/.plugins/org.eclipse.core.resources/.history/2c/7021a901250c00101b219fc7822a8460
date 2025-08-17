@@ -1,0 +1,126 @@
+/*
+ * spi_loopback.c
+ *
+ *  Created on: Mar 28, 2025
+ *      Author: alessandro.davi
+ */
+
+#include <stdio.h>
+#include <string.h>
+#include "stm32f103xx.h"
+#include "stm32f103xx_spi_driver.h"
+#include "stm32f103xx_gpio_driver.h"
+
+extern void initialise_monitor_handles(void);
+
+
+// PB12 -- SPI2_NSS
+// PB13 -- SPI2_SCK
+// PB14 -- SPI2_MISO
+// PB15 -- SPI2_MOSI
+
+void SPI2_GPIO_Inits() {
+	GPIO_Handle_t SPIPins;
+	SPIPins.pGPIOx = GPIOB;
+	SPIPins.GPIO_PinConfig.GPIO_PinMode = OUT_10;
+	SPIPins.GPIO_PinConfig.GPIO_PinOPType = GPIO_OUT_PP;
+
+	// NSS
+	SPIPins.GPIO_PinConfig.GPIO_PinNumber = GPIO_PIN_NO_12;
+	GPIO_Init(&SPIPins);
+
+	// SCK
+	SPIPins.GPIO_PinConfig.GPIO_PinOPType = GPIO_OUT_AF_PP;
+	SPIPins.GPIO_PinConfig.GPIO_PinNumber = GPIO_PIN_NO_13;
+	GPIO_Init(&SPIPins);
+
+	// MOSI
+	SPIPins.GPIO_PinConfig.GPIO_PinOPType = GPIO_OUT_AF_PP;
+	SPIPins.GPIO_PinConfig.GPIO_PinNumber = GPIO_PIN_NO_15;
+	GPIO_Init(&SPIPins);
+
+//	 MISO
+	 SPIPins.GPIO_PinConfig.GPIO_PinINType = GPIO_IN_FLOATING;
+	 SPIPins.GPIO_PinConfig.GPIO_PinNumber = GPIO_PIN_NO_14;
+	 GPIO_Init(&SPIPins);
+}
+
+
+void SPI2_Inits() {
+	SPI_Handle_t SPI2Handle;
+
+	// apontar pro endereço do spi2
+	SPI2Handle.pSPIx = SPI2;
+
+	SPI2Handle.Config.SPI_BusConfig = SPI_BUS_CONFIG_FD;
+	SPI2Handle.Config.SPI_DeviceMode = SPI_DEVICE_MODE_MASTER;
+	SPI2Handle.Config.SPI_SClkSpeed = SPI_SCLK_SPEED_DIV4; // generates sclk of 4mhz
+	SPI2Handle.Config.SPI_DFF = SPI_DFF_8BITS;
+	SPI2Handle.Config.SPI_CPOL = SPI_CPOL_LOW;
+	SPI2Handle.Config.SPI_CPHA = SPI_CPHA_LOW;
+	SPI2Handle.Config.SPI_SSM = SPI_SSM_EN; // Software  slave management enabled for NSS pin
+
+//	SPI2Handle.pSPIx->SR &= ~(1 << SPI_SR_MODF);
+
+	SPI_Init(&SPI2Handle);
+}
+
+
+void GPIO_ButtonInit(void) {
+	GPIO_Handle_t GPIOBtn;
+
+	 GPIOBtn.pGPIOx = GPIOA;
+	 GPIOBtn.GPIO_PinConfig.GPIO_PinNumber = GPIO_PIN_NO_8;
+	 GPIOBtn.GPIO_PinConfig.GPIO_PinMode = IN;
+	 GPIOBtn.GPIO_PinConfig.GPIO_PinINType = GPIO_IN_PUD;
+	 GPIO_Init(&GPIOBtn);
+}
+
+void delay(void) {
+	for(uint32_t i = 0; i < 500000/2; i++);
+}
+
+
+int main(void) {
+	uint8_t value = 162;
+	uint8_t receivedData;
+	uint32_t timeout = 1000000;
+
+	initialise_monitor_handles();
+
+	SPI2_GPIO_Inits();
+	SPI2_Inits();
+	GPIO_ButtonInit();
+
+	// Makes NSS signal internally high and avoid MODF error ( ONLY USED WHEN SSM = 1 )
+	SPI_SSIConfig(SPI2, ENABLE);
+	while (1) {
+		while (! GPIO_ReadFromInputPin(GPIOA, GPIO_PIN_NO_8));
+		SPI_PeripheralControl(SPI2, ENABLE);
+		printf("CR1: 0x%08lX\n", SPI2->CR1);
+
+		// 🔎 Aguarda TXE antes de enviar
+		uint32_t timeout = 1000000;
+		while (!(SPI2->SR & (1 << SPI_SR_TXE))) {
+			if (--timeout == 0) {
+				printf("ERRO: Timeout esperando TXE = 1\n");
+				break;
+			}
+		}
+		printf("TXE setado, enviando dado...\n");
+		SPI_SendData(SPI2, &value, 1);
+
+
+		timeout = 1000000;
+		while (!(SPI2->SR & (1 << SPI_SR_RXNE))) {
+			if (--timeout == 0) {
+				printf("ERRO: Timeout esperando RXNE = 1\n");
+				break;
+			}
+		}
+		SPI_ReceiveData(SPI2, &receivedData, 1);
+		SPI_PeripheralControl(SPI2, DISABLE);
+
+		printf("Enviado: %u | Recebido: %u\n", value, receivedData);
+	}
+}

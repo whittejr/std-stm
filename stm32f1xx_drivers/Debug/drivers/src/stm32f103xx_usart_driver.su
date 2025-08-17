@@ -1,0 +1,7 @@
+../drivers/src/stm32f103xx_usart_driver.c:12:9:USART_GetFlagStatus	16	static
+../drivers/src/stm32f103xx_usart_driver.c:19:6:USART_PCLKControl	16	static
+../drivers/src/stm32f103xx_usart_driver.c:37:6:USART_PeripheralControl	16	static
+../drivers/src/stm32f103xx_usart_driver.c:58:6:USART_Init	24	static
+../drivers/src/stm32f103xx_usart_driver.c:159:6:USART_SendData	32	static
+../drivers/src/stm32f103xx_usart_driver.c:215:6:USART_ReceiveData	32	static
+../drivers/src/stm32f103xx_usart_driver.c:354:6:USART_SetBaudRate	40	static

@@ -1,0 +1,6 @@
+../Drivers/STM32WBxx_HAL_Driver/Inc/stm32wbxx_ll_bus.h:539:22:LL_AHB2_GRP1_EnableClock	1
+../Drivers/STM32WBxx_HAL_Driver/Inc/stm32wbxx_ll_bus.h:939:22:LL_APB1_GRP1_EnableClock	1
+../Drivers/STM32WBxx_HAL_Driver/Inc/stm32wbxx_ll_bus.h:1274:22:LL_APB2_GRP1_EnableClock	1
+../Core/Src/msp.c:13:6:HAL_MspInit	1
+../Core/Src/msp.c:29:6:HAL_UART_MspInit	1
+../Core/Src/msp.c:55:6:HAL_TIM_PWM_MspInit	1

@@ -1,0 +1,10 @@
+19:00:15 **** Incremental Build of configuration Debug for project UART1_EXAMPLE_IT ****
+make -j20 all 
+arm-none-eabi-size  UART1_EXAMPLE_IT.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12932	     12	   1828	  14772	   39b4	UART1_EXAMPLE_IT.elf
+Finished building: default.size.stdout
+ 
+
+19:00:16 Build Finished. 0 errors, 0 warnings. (took 179ms)
+

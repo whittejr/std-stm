@@ -1,0 +1,9 @@
+current_time
+last_interrupt_time
+image_bw
+rcv_buf
+MY_ADDR
+epd.framebuffer
+clk_freq
+count
+input_captures

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<item key="replaceBarOpen" value="false"/>
+	<list key="searchhistory">
+		<item value="HAL_TIM_PWM_CONFIG"/>
+		<item value="HAL_TIM_OC_DelayElapsedCallback"/>
+		<item value="TIM_Output_Compare_and_PWM_modes"/>
+		<item value="uart_handletypedef"/>
+		<item value="uart_handle"/>
+		<item value="Uart_handle"/>
+		<item value="UART_HandleTypeDef"/>
+		<item value="handle"/>
+		<item value="gpio"/>
+		<item value="Timer17"/>
+		<item value="tim2"/>
+		<item value="htim16"/>
+		<item value="TIM2"/>
+		<item value="tim17"/>
+		<item value="TIM16"/>
+	</list>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item key="selection" value="image"/>
+		<item key="wrap" value="true"/>
+		<item key="casesensitive" value="false"/>
+		<item key="wholeword" value="false"/>
+		<item key="incremental" value="false"/>
+		<item key="isRegEx" value="false"/>
+		<list key="findhistory">
+			<item value="image"/>
+			<item value="framebuff"/>
+			<item value="framebuffer"/>
+			<item value="epd_is_busy"/>
+			<item value="reset"/>
+			<item value="busy"/>
+			<item value="write"/>
+			<item value="epd_write"/>
+			<item value="epd_"/>
+			<item value="data"/>
+			<item value="over"/>
+			<item value="paint_clear"/>
+			<item value="paintcl"/>
+			<item value="selectim"/>
+			<item value="EPD_SPI"/>
+		</list>
+		<list key="replacehistory">
+			<item value="EPD_RST_PIN"/>
+			<item value="EPD_RST_PORT"/>
+			<item value="EPD_SCK_PORT"/>
+			<item value="EPD_SDA_PIN"/>
+			<item value="EPD_SDA_PORT"/>
+			<item value="EPD_BSY_PIN"/>
+			<item value="EPD_BSY_PORT"/>
+			<item value="EPD_CS_PIN"/>
+			<item value="EPD_CS_PORT"/>
+			<item value="EPD_DC_PIN"/>
+			<item value="EPD_DC_PORT"/>
+			<item value="EPD_RES_PIN"/>
+			<item value="EPD_RES_PORT"/>
+			<item value="EPD_SPI"/>
+			<item value="Config"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="807"/>
+		<item key="DIALOG_Y_ORIGIN" value="264"/>
+		<item key="DIALOG_WIDTH" value="322"/>
+		<item key="DIALOG_HEIGHT" value="391"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-12|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+	<section name="org.eclipse.ui.texteditor.GotoLineAction$GotoLineDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="724"/>
+		<item key="DIALOG_Y_ORIGIN" value="392"/>
+	</section>
+</section>

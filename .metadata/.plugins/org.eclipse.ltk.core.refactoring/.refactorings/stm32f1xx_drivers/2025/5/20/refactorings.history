@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;stm32f1xx_drivers/Src/i2c_slave_tx_string2&apos; to &apos;i2c_slave_tx_string2.c&apos;" description="Rename resource &apos;i2c_slave_tx_string2&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Src/i2c_slave_tx_string2" name="i2c_slave_tx_string2.c" stamp="1747257996811" updateReferences="true"/>
+</session>

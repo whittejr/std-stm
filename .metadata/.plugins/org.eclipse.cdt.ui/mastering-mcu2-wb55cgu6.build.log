@@ -1,0 +1,10 @@
+18:19:28 **** Incremental Build of configuration Debug for project mastering-mcu2-wb55cgu6 ****
+make -j20 all 
+arm-none-eabi-size  mastering-mcu2-wb55cgu6.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7692	     12	   1724	   9428	   24d4	mastering-mcu2-wb55cgu6.elf
+Finished building: default.size.stdout
+ 
+
+18:19:28 Build Finished. 0 errors, 0 warnings. (took 182ms)
+

@@ -1,0 +1,10 @@
+17:41:16 **** Incremental Build of configuration Debug for project mcu2 ****
+make -j20 all 
+arm-none-eabi-size  mcu2.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5860	     16	   1640	   7516	   1d5c	mcu2.elf
+Finished building: default.size.stdout
+ 
+
+17:41:17 Build Finished. 0 errors, 0 warnings. (took 185ms)
+

@@ -1,0 +1,36 @@
+21:01:26 **** Incremental Build of configuration Debug for project timer_IC_1 ****
+make -j20 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32WB55xx -c -I../Core/Inc -I../Drivers/STM32WBxx_HAL_Driver/Inc -I../Drivers/STM32WBxx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32WBxx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -specs=rdimon.specs -lc -lrdimon -u_printf_float -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:38:14: warning: unused variable 'user_msg' [-Wunused-variable]
+   38 |         char user_msg[100];
+      |              ^~~~~~~~
+../Core/Src/main.c:36:16: warning: unused variable 'user_signal_freq' [-Wunused-variable]
+   36 |         double user_signal_freq = 0;
+      |                ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:35:16: warning: unused variable 'user_signal_time_period' [-Wunused-variable]
+   35 |         double user_signal_time_period = 0;
+      |                ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:34:16: warning: unused variable 'timer16_cnt_res' [-Wunused-variable]
+   34 |         double timer16_cnt_res = 0;
+      |                ^~~~~~~~~~~~~~~
+../Core/Src/main.c:33:16: warning: unused variable 'timer16_cnt_freq' [-Wunused-variable]
+   33 |         double timer16_cnt_freq = 0;
+      |                ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:32:18: warning: unused variable 'capture_difference' [-Wunused-variable]
+   32 |         uint32_t capture_difference = 0;
+      |                  ^~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "timer_IC_1.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\alessandro.davi\Desktop\std-stm\timer_IC_1\STM32WB55CGUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="timer_IC_1.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: timer_IC_1.elf
+ 
+arm-none-eabi-size  timer_IC_1.elf 
+arm-none-eabi-objdump -h -S timer_IC_1.elf  > "timer_IC_1.list"
+   text	   data	    bss	    dec	    hex	filename
+  29532	    472	   2216	  32220	   7ddc	timer_IC_1.elf
+Finished building: default.size.stdout
+ 
+Finished building: timer_IC_1.list
+ 
+
+21:01:27 Build Finished. 0 errors, 6 warnings. (took 636ms)
+

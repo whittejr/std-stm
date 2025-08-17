@@ -1,0 +1,2 @@
+../drivers/src/stm32f103xx_rcc_driver.c:15:10:RCC_GetPCLK1Value	6
+../drivers/src/stm32f103xx_rcc_driver.c:49:10:RCC_GetPCLK2Value	6

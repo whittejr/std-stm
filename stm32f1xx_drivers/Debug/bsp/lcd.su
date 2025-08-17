@@ -1,0 +1,10 @@
+../bsp/lcd.c:11:6:lcd_delay_1ms	16	static
+../bsp/lcd.c:16:6:lcd_delay_ms	16	static
+../bsp/lcd.c:21:6:lcd_delay_40us	16	static
+../bsp/lcd.c:31:6:lcd_send_cmd	32	static
+../bsp/lcd.c:54:6:lcd_send_data	32	static
+../bsp/lcd.c:76:6:lcd_clear	24	static
+../bsp/lcd.c:96:6:lcd_gotoxy	32	static
+../bsp/lcd.c:117:6:lcd_init	16	static
+../bsp/lcd.c:155:6:lcd_puts	16	static
+../bsp/lcd.c:166:6:lcd_putchar	16	static

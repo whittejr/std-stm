@@ -1,0 +1,10 @@
+../Drivers/STM32WBxx_HAL_Driver/Inc/stm32wbxx_ll_bus.h:539:22:LL_AHB2_GRP1_EnableClock	24	static
+../Core/Src/main.c:31:5:main	152	static
+../Core/Src/main.c:76:6:UART1_Init	8	static
+../Core/Src/main.c:90:6:Timer2_Init	24	static
+../Core/Src/main.c:112:6:Timer17_Init	8	static
+../Core/Src/main.c:122:6:GPIO_Init	32	static
+../Core/Src/main.c:131:6:SystemClockConfig_HSE	120	static
+../Core/Src/main.c:226:6:LSE_Configuration	8	static
+../Core/Src/main.c:240:6:HAL_TIM_IC_CaptureCallback	16	static
+../Core/Src/main.c:255:6:Error_handler	4	static
